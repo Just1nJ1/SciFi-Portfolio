@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Sci-Fi Portfolio Portal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=VT323&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="starfield"></div>
+
+    <header class="control-panel">
+        <div class="panel-container">
+            <div class="status-indicator"></div>
+            <nav class="nav-console">
+                <a href="#home" class="nav-btn active">HOME</a>
+                <a href="#about" class="nav-btn">ABOUT</a>
+                <a href="#projects" class="nav-btn">PROJECTS</a>
+                <a href="#contact" class="nav-btn">CONTACT</a>
+            </nav>
+            <div class="system-info">
+                <span class="system-status">SYSTEM ONLINE</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <div class="terminal-controls">
+                        <div class="control-btn red"></div>
+                        <div class="control-btn yellow"></div>
+                        <div class="control-btn green"></div>
+                    </div>
+                    <div class="terminal-title">INCOMING TRANSMISSION</div>
+                </div>
+                <div class="terminal-content">
+                    <div class="typewriter">
+                        <p class="transmission-text">Welcome to the Neural Network...</p>
+                        <p class="transmission-text">Accessing personnel file: [REDACTED]</p>
+                        <p class="transmission-text">Security clearance: GRANTED</p>
+                        <p class="transmission-text">Initiating interface...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="data-panel">
+                <h2 class="section-title">PERSONNEL DATA FILE</h2>
+                <div class="scan-lines"></div>
+                <div class="data-content">
+                    <div class="data-row">
+                        <span class="data-label">NAME:</span>
+                        <span class="data-value">SUPERNOVA DEVELOPER</span>
+                    </div>
+                    <div class="data-row">
+                        <span class="data-label">ROLE:</span>
+                        <span class="data-value">FULL-STACK ENGINEER</span>
+                    </div>
+                    <div class="data-row">
+                        <span class="data-label">LOCATION:</span>
+                        <span class="data-value">DIGITAL REALM</span>
+                    </div>
+                    <div class="data-row">
+                        <span class="data-label">SPECIALIZATION:</span>
+                        <span class="data-value">AI INTEGRATION, WEB TECHNOLOGIES</span>
+                    </div>
+                    <div class="data-row">
+                        <span class="data-label">STATUS:</span>
+                        <span class="data-value active">OPERATIONAL</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <h2 class="section-title">PROJECT DATABASE</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="card-front">
+                        <div class="project-icon">⚡</div>
+                        <h3>NEURAL INTERFACE</h3>
+                        <p>Advanced AI integration system</p>
+                    </div>
+                    <div class="card-back">
+                        <h4>NEURAL INTERFACE</h4>
+                        <p>Real-time AI communication protocol with quantum encryption</p>
+                        <div class="tech-stack">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>TensorFlow</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="card-front">
+                        <div class="project-icon">🌌</div>
+                        <h3>COSMIC EXPLORER</h3>
+                        <p>Interactive space visualization</p>
+                    </div>
+                    <div class="card-back">
+                        <h4>COSMIC EXPLORER</h4>
+                        <p>3D starfield renderer with real astronomical data</p>
+                        <div class="tech-stack">
+                            <span>Three.js</span>
+                            <span>WebGL</span>
+                            <span>D3.js</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="card-front">
+                        <div class="project-icon">🔮</div>
+                        <h3>DIGITAL ORACLE</h3>
+                        <p>Predictive analytics platform</p>
+                    </div>
+                    <div class="card-back">
+                        <h4>DIGITAL ORACLE</h4>
+                        <p>Machine learning prediction engine with 99.7% accuracy</p>
+                        <div class="tech-stack">
+                            <span>Python</span>
+                            <span>Scikit-learn</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="comm-panel">
+                <h2 class="section-title">COMMUNICATION PANEL</h2>
+                <div class="contact-grid">
+                    <div class="contact-method">
+                        <div class="comm-icon">📡</div>
+                        <h3>SIGNAL BEACON</h3>
+                        <p>Send transmission</p>
+                        <button class="comm-btn">INITIATE CONTACT</button>
+                    </div>
+                    <div class="contact-method">
+                        <div class="comm-icon">🌐</div>
+                        <h3>NETWORK NODE</h3>
+                        <p>Access digital presence</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link">GITHUB</a>
+                            <a href="#" class="social-link">LINKEDIN</a>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <div class="comm-icon">📬</div>
+                        <h3>DATA STREAM</h3>
+                        <p>Direct message protocol</p>
+                        <button class="comm-btn">OPEN CHANNEL</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="system-footer">
+        <div class="footer-content">
+            <div class="status-bar">
+                <span class="status-text">SYSTEM READY</span>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+            </div>
+            <div class="system-info">
+                <span>NEURAL INTERFACE v2.1.47</span>
+                <span>LAST UPDATE: 2025.10.16</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
